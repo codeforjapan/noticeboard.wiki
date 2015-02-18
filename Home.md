@@ -22,12 +22,19 @@ Code for Japan掲示板
 * [CfX【Code for コミュニティ】メンバー向けグループ](https://www.facebook.com/groups/codefornamie/)
 
 #### 目的別Facebookグループ
+* [CfJ 井戸端会議の会場運用グループ](https://www.facebook.com/groups/668752876500612/)
 * [CfJ テクニカルチーム](https://www.facebook.com/groups/697692713580775/)
 * [CfJ自治体対応チーム](https://www.facebook.com/groups/528996470501484/)
 * [CfJ 海外情報発信チーム](https://www.facebook.com/groups/translatecfn/)
 * [Code for Namie 応援団](https://www.facebook.com/groups/codefornamie/)
 * [CfJ 「Code for 議会 プロジェクト」準備室](https://www.facebook.com/groups/549790608432676/)
 * [Code for Transit 意見交換グループ](https://www.facebook.com/groups/498588726930246/)
+* [5374（ゴミナシ）.jp](https://www.facebook.com/groups/554468327982662/)
+	- [5374. jp](http://5374.jp/)
+* [Spending.jp ディスカッション](https://www.facebook.com/groups/spendingjp/)
+	- [税金はどこへ行った](http://spending.jp/)
+* [CKAN日本語](https://www.facebook.com/groups/327233017355370/)
+	- [Data for Japan](http://dataforjapan.org/)
 
 -----------
 
