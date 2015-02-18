@@ -15,9 +15,19 @@ Code for Japan掲示板
 * [次回のワークショップ（3/1)](http://goo.gl/VWVIdG)
 * [次回の井戸端会議（2/19）](http://goo.gl/98CdK7)
 
-### 関連グループ
-* [浪江応援団](http://goo.gl/HgzkQR)
-* [ブリゲイド（非公開G）](http://goo.gl/HgzkQR)
+### 関連サイト
+
+#### Facebookグループ
+* [Code for Japan 参加メンバー向けグループ](https://www.facebook.com/groups/codeforjapan/)
+* [CfX【Code for コミュニティ】メンバー向けグループ](https://www.facebook.com/groups/codefornamie/)
+
+#### 目的別Facebookグループ
+* [CfJ テクニカルチーム](https://www.facebook.com/groups/697692713580775/)
+* [CfJ自治体対応チーム](https://www.facebook.com/groups/528996470501484/)
+* [CfJ 海外情報発信チーム](https://www.facebook.com/groups/translatecfn/)
+* [Code for Namie 応援団](https://www.facebook.com/groups/codefornamie/)
+* [CfJ 「Code for 議会 プロジェクト」準備室](https://www.facebook.com/groups/549790608432676/)
+* [Code for Transit 意見交換グループ](https://www.facebook.com/groups/498588726930246/)
 
 -----------
 
@@ -28,3 +38,4 @@ Code for Japan掲示板
 * [Twitter](https://twitter.com/codeforJP)
 * [YouTube](http://goo.gl/BwubjU)
 * [Doorkeeper](http://codeforjapan.doorkeeper.jp/)
+* [Slack](https://cfj.slack.com/)
