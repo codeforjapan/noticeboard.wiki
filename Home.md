@@ -8,12 +8,11 @@ Code for Japan掲示板
 * [よくある質問](http://goo.gl/T2coKI)
 
 ### トピックス
-* [IODD開催地一覧（2/21）](http://goo.gl/W9quBo)
-* [浪江町フェローの第2期募集](http://goo.gl/4ybhAN)
+* [コードフォージャパンと共に浪江町の復興支援を支援するマネージャー募集](https://www.wantedly.com/projects/16264)
 
 ### イベント情報
-* [次回のワークショップ（3/1)](http://goo.gl/VWVIdG)
-* [次回の井戸端会議（2/19）](http://goo.gl/98CdK7)
+* [第10回Brigadeワークショップ/インフォグラフィックスをハンズオンで学ぶワークショップ（3/1)](https://www.facebook.com/events/333640880165471/)
+* [第61回 Code for Japan 井戸端会議（2/26）](https://codeforjapan.doorkeeper.jp/events/20877)
 
 ### 関連サイト
 
