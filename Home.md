@@ -1,8 +1,6 @@
 Code for Japan掲示板
 =============
 
------------
-
 ### トピックス
 
 #### Code for Japan フェロー募集
@@ -16,17 +14,22 @@ Code for Japanでは、浪江町の復興支援を支援するフェローを募
 - 2015/02/22（日）14～16時 [Peatixイベントページ](http://peatix.com/event/74564/)
 - 2015/02/28（土）14～16時 [Peatixイベントページ](http://peatix.com/event/74629/)
 
-説明会の場所：東京都中央区銀座7-2-6　リクルートアネックス1ビル　B1F メディアテクノロジーラボ
+説明会の場所：  
+東京都中央区銀座7-2-6　リクルートアネックス1ビル　B1F メディアテクノロジーラボ
+
+-----------
 
 ### イベント情報
 * [第10回Brigadeワークショップ/インフォグラフィックスをハンズオンで学ぶワークショップ（3/1)](https://www.facebook.com/events/333640880165471/)
 * [Code for Japan 井戸端会議 イベント情報](https://www.facebook.com/groups/codeforjapan/events/)
 
+-----------
+
 ### 関連サイト
 
 #### Facebookグループ
-* [Code for Japan 参加メンバー向けグループ](https://www.facebook.com/groups/codeforjapan/)
-* [CfX【Code for コミュニティ】メンバー向けグループ](https://www.facebook.com/groups/codefornamie/)
+* **[Code for Japan 参加メンバー向けグループ](https://www.facebook.com/groups/codeforjapan/)**
+* **[CfX【Code for コミュニティ】メンバー向けグループ](https://www.facebook.com/groups/codefornamie/)**
 
 #### 目的別Facebookグループ
 * [CfJ 井戸端会議の会場運用グループ](https://www.facebook.com/groups/668752876500612/)
