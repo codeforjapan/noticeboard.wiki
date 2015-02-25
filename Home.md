@@ -3,9 +3,6 @@ Code for Japan掲示板
 
 -----------
 
-### 情報まとめ板
-* [自己紹介ボード](http://goo.gl/gVssBo)
-
 ### トピックス
 
 #### Code for Japan フェロー募集
