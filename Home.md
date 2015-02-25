@@ -8,7 +8,19 @@ Code for Japan掲示板
 * [よくある質問](http://goo.gl/T2coKI)
 
 ### トピックス
-* [コードフォージャパンと共に浪江町の復興支援を支援するマネージャー募集](https://www.wantedly.com/projects/16264)
+
+#### Code for Japan フェロー募集
+Code for Japanでは、浪江町の復興支援を支援するフェローを募集してます。
+
+#### 募集要項 
+* [プロジェクトマネージャー募集](https://www.wantedly.com/projects/16264)
+* [デザイナー募集](https://www.wantedly.com/projects/16415)
+
+### フェロー募集説明会
+- 2015/02/22（日）14～16時 [Peatixイベントページ](http://peatix.com/event/74564/)
+- 2015/02/28（土）14～16時 [Peatixイベントページ](http://peatix.com/event/74629/)
+
+説明会の場所：東京都中央区銀座7-2-6　リクルートアネックス1ビル　B1F メディアテクノロジーラボ
 
 ### イベント情報
 * [第10回Brigadeワークショップ/インフォグラフィックスをハンズオンで学ぶワークショップ（3/1)](https://www.facebook.com/events/333640880165471/)
