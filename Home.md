@@ -12,7 +12,7 @@ Code for Japan掲示板
 
 ### イベント情報
 * [第10回Brigadeワークショップ/インフォグラフィックスをハンズオンで学ぶワークショップ（3/1)](https://www.facebook.com/events/333640880165471/)
-* [第61回 Code for Japan 井戸端会議（2/26）](https://codeforjapan.doorkeeper.jp/events/20877)
+* [Code for Japan 井戸端会議 イベント情報](https://www.facebook.com/groups/codeforjapan/events/)
 
 ### 関連サイト
 
