@@ -76,14 +76,14 @@ Code for Japanでは、浪江町の復興支援を支援するフェローを募
 * 取材や記事の執筆をお願いしたい。
 * アイデアソンやハッカソンの開催で相談したい。  
 -> よろずメールにてご連絡下さい。個々の状況に応じてご案内します。  
--> メールはこちらへ、[info[@]code4japan.org宛](mailto:info@code4japan.org)
+-> メールはこちらへ、[info[@]code4japan.org](mailto:info@code4japan.org)
 　
 * イベントの開催予定を知りたい。
 -> Japanの主催＆後援イベントや、井戸端会議のカレンダーがありますので参照下さい。  
 -> http://code4japan.org/Event
 
 * 意見や提言をしたい。  
--> Code for Japanの[Facebookグループ](https://www.facebook.com/groups/codeforjapan/)で自由に投稿して下さい。非公開を希望する場合は、[info[@]code4japan.org宛](mailto:info@code4japan.org)にメールをください
+-> Code for Japanの[Facebookグループ](https://www.facebook.com/groups/codeforjapan/)で自由に投稿して下さい。非公開を希望する場合は、[info[@]code4japan.org](mailto:info@code4japan.org)にメールをください
 
 * 運営の中身が見えない。  
 -> すみません、手が行き届かず…。一期目の決算書などは近日中にサイトで公開の予定です。
