@@ -57,8 +57,8 @@ Code for Japanでは、浪江町の復興支援を支援するフェローを募
 * [YouTube](https://www.youtube.com/user/codeforJP)
 * [Doorkeeper](http://codeforjapan.doorkeeper.jp/)
 * [Slack](https://cfj.slack.com/)
-* [FLickr - CFJ 1](https://www.flickr.com/people/codeforjapan/)
-* [FLickr - CFJ 2](http://www.flickr.com/photos/codeforjapan/)
+* [FLickr](https://www.flickr.com/people/codeforjapan/)
+    - [photos](http://www.flickr.com/photos/codeforjapan/)
 * [FLickr - CfJ Brigade](https://www.flickr.com/photos/124910724@N05/)
 * [GitHub](https://github.com/codeforjapan)
 
