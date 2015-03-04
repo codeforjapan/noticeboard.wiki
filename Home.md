@@ -56,6 +56,14 @@ Code for Japanでは、浪江町の復興支援を支援するフェローを募
 * [YouTube](https://www.youtube.com/user/codeforJP)
 * [Doorkeeper](http://codeforjapan.doorkeeper.jp/)
 * [Slack](https://cfj.slack.com/)
+    - [#general - Code for Japan 全般について話しをするチャンネルです](https://cfj.slack.com/messages/general/)
+    - [#idobata - Code for Japan井戸端会議について話しをするチャンンルです](https://cfj.slack.com/messages/idobata/)
+    - [#pre-ctf-meetup - Civic Tech Forum 前夜祭の運営の連絡チャンネルです](https://cfj.slack.com/messages/pre-ctf-meetup/)
+    - [#public-relations - PR戦略について語るスレです。](https://cfj.slack.com/messages/public-relations/)
+    - [#random - 雑談をするチャンネルです](https://cfj.slack.com/messages/random/)
+    - [#sandbox - 投稿の練習やテストをするチャンネルです](https://cfj.slack.com/messages/sandbox/)
+    - [#summit-future - Code for Japan Summitでは、これをやりたい！などを話すチャンネル](https://cfj.slack.com/messages/summit-future/)
+    - [#bounenkai - Code for Japan忘年会の企画を語るスレ](https://cfj.slack.com/messages/bounenkai/)
 * [FLickr](https://www.flickr.com/people/codeforjapan/)
     - [photos](http://www.flickr.com/photos/codeforjapan/)
 * [FLickr - CfJ Brigade](https://www.flickr.com/photos/124910724@N05/)
@@ -98,4 +106,3 @@ Code for Japanでは、浪江町の復興支援を支援するフェローを募
 
 ##### ネタ元
 * [よくある質問](http://goo.gl/T2coKI)
-
