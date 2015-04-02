@@ -7,13 +7,12 @@ Code for Japan掲示板
 Code for Japanでは、浪江町の復興支援を支援するフェローを募集してます。
 
 #### 募集要項 
-* <del>[プロジェクトマネージャー募集](https://www.wantedly.com/projects/16264)</del>
 * [デザイナー募集](https://www.wantedly.com/projects/16415)
 
 -----------
 
 ### イベント情報
-* [第11回Brigadeワークショップ「Brigadeイベントにすぐに役立つ！グラレコで合意形成を加速せよ」〜Code for Japan Summitでも大活躍したグラフィックレコーディングを体系的に学ぶ〜](https://codeforjapan.doorkeeper.jp/events/22340)
+* [第11回Brigadeワークショップ「Brigadeイベントにすぐに役立つ！グラレコで合意形成を加速せよ」](https://codeforjapan.doorkeeper.jp/events/22340)
 * [Code for Japan 井戸端会議 イベント情報](https://www.facebook.com/groups/codeforjapan/events/)
 
 -----------
