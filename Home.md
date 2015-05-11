@@ -14,9 +14,9 @@ Code for Japanでは、浪江町の復興支援を支援するフェローを募
 ### イベント情報
 
 #### Code for Japan 井戸端会議 イベント情報
-* [Facebookグループイベント](https://www.facebook.com/groups/codeforjapan/events/)
-* [Meetup](http://www.meetup.com/IdobataKaigi/)
+* [Facebookグループ](https://www.facebook.com/groups/codeforjapan/events/)
 * [Doorkeeper](http://codeforjapan.doorkeeper.jp/)
+* [Meetup](http://www.meetup.com/IdobataKaigi/)
 
 -----------
 
