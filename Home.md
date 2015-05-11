@@ -61,6 +61,7 @@ Code for Japanでは、浪江町の復興支援を支援するフェローを募
 * [FLickr - CfJ Brigade](https://www.flickr.com/photos/124910724@N05/)
 * [GitHub](https://github.com/codeforjapan)
 * [Code for Japan イベントカレンダー](https://www.google.com/calendar/embed?src=ma1q7q8ckclkm6d83kc6l5dkkk%40group.calendar.google.com&ctz=Asia/Tokyo)
+     - <https://www.google.com/calendar/ical/ma1q7q8ckclkm6d83kc6l5dkkk%40group.calendar.google.com/public/basic.ics>
      - カレンダーID ma1q7q8ckclkm6d83kc6l5dkkk@group.calendar.google.com
 
 -----
