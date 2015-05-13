@@ -53,7 +53,7 @@ Code for Japanでは、浪江町の復興支援を支援するフェローを募
 * [Slack](https://cfj.slack.com/)
     - [#general - Code for Japan 全般について話しをするチャンネルです](https://cfj.slack.com/messages/general/)
     - [#github - Code for Japan GitHubのアクティビティ受信するチャンネルです](https://cfj.slack.com/messages/github/)
-    - [#governance ->Code for Japanの今後を皆で考えるために議論をするチャンネルです](https://cfj.slack.com/messages/governance/)
+    - [#governance - Code for Japanの今後を皆で考えるために議論をするチャンネルです](https://cfj.slack.com/messages/governance/)
     - [#idobata - Code for Japan井戸端会議について話しをするチャンンルです](https://cfj.slack.com/messages/idobata/)
     - [#public-relations - PR戦略について語るスレです。](https://cfj.slack.com/messages/public-relations/)
     - [#random - 雑談をするチャンネルです](https://cfj.slack.com/messages/random/)
