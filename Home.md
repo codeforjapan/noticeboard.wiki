@@ -71,10 +71,8 @@ Code for Japanでは、浪江町の復興支援を支援するフェローを募
 
 ##### GitHub
 * [GitHub Training](https://training.github.com/)
-
 * [GitHub Git Cheat Sheet](https://training.github.com/kit/downloads/github-git-cheat-sheet.pdf)
 * [GitHub Git Cheat Sheet (日本語)](https://training.github.com/kit/downloads/ja/github-git-cheat-sheet.pdf)
-
 * [GitHub Cheat Sheet](http://git.io/sheet)
 * [GitHub Cheat Sheet (日本語)](https://github.com/tiimgreen/github-cheat-sheet/blob/master/README.ja.md)
 
