@@ -67,6 +67,10 @@ Code for Japanでは、浪江町の復興支援を支援するフェローを募
      - <https://www.google.com/calendar/ical/ma1q7q8ckclkm6d83kc6l5dkkk%40group.calendar.google.com/public/basic.ics>
      - カレンダーID ma1q7q8ckclkm6d83kc6l5dkkk@group.calendar.google.com
 
+### ツールの使い方
+
+#### Slack
+* [Slackメモ](http://slack.keihin.blue/)
 -----
 
 ### よくある質問
