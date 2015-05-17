@@ -69,8 +69,14 @@ Code for Japanでは、浪江町の復興支援を支援するフェローを募
 
 ### ツールの使い方
 
-#### Slack
+##### GitHub
+
+* [GitHub Cheat Sheet](http://git.io/sheet)
+* [GitHub Cheat Sheet (日本語)](https://github.com/tiimgreen/github-cheat-sheet/blob/master/README.ja.md)
+
+##### Slack
 * [Slackメモ](http://slack.keihin.blue/)
+
 -----
 
 ### よくある質問
