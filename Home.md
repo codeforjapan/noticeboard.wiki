@@ -34,6 +34,7 @@ Code for Japanでは、浪江町の復興支援を支援するフェローを募
 * **[Code for Namie 応援団](https://www.facebook.com/groups/codefornamie/)**
 * _[CfJ 「Code for 議会 プロジェクト」準備室](https://www.facebook.com/groups/549790608432676/)_
 * _[Code for Transit 意見交換グループ](https://www.facebook.com/groups/498588726930246/)_
+* _[オープンデータ＆オープンガバメント推進議員ネットワーク](https://www.facebook.com/CodeforGiin)_
 * [5374（ゴミナシ）.jp](https://www.facebook.com/groups/554468327982662/)
 	- [5374. jp](http://5374.jp/)
 * [Spending.jp ディスカッション](https://www.facebook.com/groups/spendingjp/)
