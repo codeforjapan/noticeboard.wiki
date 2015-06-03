@@ -21,6 +21,10 @@ Code for Japanでは、浪江町の復興支援を支援するフェローを募
 * [Doorkeeper](http://codeforjapan.doorkeeper.jp/)
 * [Meetup](http://www.meetup.com/IdobataKaigi/)
 
+### Code for Japan の今後を考える会
+
+* [Code for Japan の今後を考える会](https://github.com/codeforjapan/governance)
+
 -----------
 
 ### 関連サイト
