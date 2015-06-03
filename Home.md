@@ -86,7 +86,8 @@ Code for Japanでは、浪江町の復興支援を支援するフェローを募
 
 ##### Slack
 * [Slackメモ](http://slack.keihin.blue/)
-* [Slack 手引き](https://www.icloud.com/keynote/AwBWCAESEEKJlXPsWcXdRu8yMSEUBSUaKuZGBWKLy_s1AF6TGzMg_7O8HOMoAv5Bvbl2h6-uFBdR2RgpByUsL5-LgQMCUCAQEEIGLIYRYLwJfc9FMv8VizdNpeSyObOCzY2tb8BaSoeUz8?redirectReason=notFound#SLACK%E5%85%A5%E9%96%80) (天野さん作)
+* [Slack 手引き (天野さん作)](https://www.icloud.com/keynote/AwBWCAESEEKJlXPsWcXdRu8yMSEUBSUaKuZGBWKLy_s1AF6TGzMg_7O8HOMoAv5Bvbl2h6-uFBdR2RgpByUsL5-LgQMCUCAQEEIGLIYRYLwJfc9FMv8VizdNpeSyObOCzY2tb8BaSoeUz8?redirectReason=notFound#SLACK%E5%85%A5%E9%96%80) 
+
 -----
 
 ### よくある質問
