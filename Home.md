@@ -13,6 +13,9 @@ Code for Japanでは、浪江町の復興支援を支援するフェローを募
 
 ### イベント情報
 
+* [Code for Japan Summit 2015 準備会キックオフ](https://www.facebook.com/events/992391680785452/)
+* [Code for Japan の今後を皆で考える会Vol.3](https://www.facebook.com/events/730916797017512/)
+
 #### Code for Japan 井戸端会議 イベント情報
 * [Facebookグループ](https://www.facebook.com/groups/codeforjapan/events/)
 * [Doorkeeper](http://codeforjapan.doorkeeper.jp/)
@@ -79,7 +82,7 @@ Code for Japanでは、浪江町の復興支援を支援するフェローを募
 
 ##### Slack
 * [Slackメモ](http://slack.keihin.blue/)
-
+* [Slack 手引き](https://www.icloud.com/keynote/AwBWCAESEEKJlXPsWcXdRu8yMSEUBSUaKuZGBWKLy_s1AF6TGzMg_7O8HOMoAv5Bvbl2h6-uFBdR2RgpByUsL5-LgQMCUCAQEEIGLIYRYLwJfc9FMv8VizdNpeSyObOCzY2tb8BaSoeUz8?redirectReason=notFound#SLACK%E5%85%A5%E9%96%80) (天野さん作)
 -----
 
 ### よくある質問
