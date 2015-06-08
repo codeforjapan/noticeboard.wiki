@@ -98,6 +98,8 @@ Code for Japanでは、各々の議論を*Slack**で行ってます。
 もし参加される方は、Code for JapanのSlackに招待いたしますので、メールアドレスをお知らせください。  
 メールアドレスは、Code for Japanのfacebookグループの[Code for Japan 参加メンバー向けグループ][1]のタイムラインで連絡をして頂くか、連絡先メールアドレス：<a href="mailto:admin@code4japan.org">admin@code4japan.org</a>にメールで連絡ください。
 
+[1]:https://www.facebook.com/groups/codeforjapan/
+
 ##### Slackの使い方
 
 * [Slackメモ](http://slack.keihin.blue/)
