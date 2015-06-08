@@ -89,10 +89,19 @@ Code for Japanでは、浪江町の復興支援を支援するフェローを募
 * [GitHub Cheat Sheet (日本語)](https://github.com/tiimgreen/github-cheat-sheet/blob/master/README.ja.md)
 
 ##### Slack
+
+Slackは、PCやスマホアプリで利用できるチャットツールです。
+
+##### Code for JapanのSlackに参加する方法
+
+Code for Japanでは、各々の議論を*Slack**で行ってます。
+もし参加される方は、Code for JapanのSlackに招待いたしますので、メールアドレスをお知らせください。  
+メールアドレスは、Code for Japanのfacebookグループの[Code for Japan 参加メンバー向けグループ][1]のタイムラインで連絡をして頂くか、連絡先メールアドレス：<a href="mailto:admin@code4japan.org">admin@code4japan.org</a>にメールで連絡ください。
+
+##### Slackの使い方
+
 * [Slackメモ](http://slack.keihin.blue/)
-* [Slack 手引き](https://www.icloud.com/keynote/AwBWCAESEEKJlXPsWcXdRu8yMSEUBSUaKuZGBWKLy_s1AF6TGzMg_7O8HOMoAv5Bvbl2h6-uFBdR2RgpByUsL5-LgQMCUCAQEEIGLIYRYLwJfc9FMv8VizdNpeSyObOCzY2tb8BaSoeUz8?redirectReason=notFound#SLACK%E5%85%A5%E9%96%80) [![cc0](http://i.creativecommons.org/p/zero/1.0/88x31.png) ](http://creativecommons.org/publicdomain/zero/1.0/deed.ja)
-
-
+* [Slack導入 手引き](https://www.icloud.com/keynote/AwBWCAESEEKJlXPsWcXdRu8yMSEUBSUaKuZGBWKLy_s1AF6TGzMg_7O8HOMoAv5Bvbl2h6-uFBdR2RgpByUsL5-LgQMCUCAQEEIGLIYRYLwJfc9FMv8VizdNpeSyObOCzY2tb8BaSoeUz8?redirectReason=notFound#SLACK%E5%85%A5%E9%96%80) [![cc0](http://i.creativecommons.org/p/zero/1.0/88x31.png) ](http://creativecommons.org/publicdomain/zero/1.0/deed.ja)
 
 -----
 
