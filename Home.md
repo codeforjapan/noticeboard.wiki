@@ -68,7 +68,7 @@ Code for Japanでは、浪江町の復興支援を支援するフェローを募
     - [#sandbox - 投稿の練習やテストをするチャンネルです](https://cfj.slack.com/messages/sandbox/)
     - [#summit-future - Code for Japan Summitでは、これをやりたい！などを話すチャンネル]
 (https://cfj.slack.com/messages/summit-future/)
-    - [#summit-2015 - Code for Japan Summi 2015についてを話すチャンネル]
+    - [#summit-2015 - Code for Japan Summit 2015についてを話すチャンネル]
 (https://cfj.slack.com/messages/summit-2015/)
 
 * [FLickr](https://www.flickr.com/people/codeforjapan/)
