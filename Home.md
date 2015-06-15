@@ -13,17 +13,10 @@ Code for Japanでは、浪江町の復興支援を支援するフェローを募
 
 ### イベント情報
 
-* [Code for Japan Summit 2015 準備会キックオフ](https://www.facebook.com/events/992391680785452/)
-* [Code for Japan の今後を皆で考える会Vol.3](https://www.facebook.com/events/730916797017512/)
-
 #### Code for Japan 井戸端会議 イベント情報
 * [Facebookグループ](https://www.facebook.com/groups/codeforjapan/events/)
 * [Doorkeeper](http://codeforjapan.doorkeeper.jp/)
 * [Meetup](http://www.meetup.com/IdobataKaigi/)
-
-### Code for Japan の今後を考える会
-
-* [Code for Japan の今後を考える会](https://github.com/codeforjapan/governance)
 
 -----------
 
@@ -48,6 +41,17 @@ Code for Japanでは、浪江町の復興支援を支援するフェローを募
 	- [税金はどこへ行った](http://spending.jp/)
 * [CKAN日本語](https://www.facebook.com/groups/327233017355370/)
 	- [Data for Japan](http://dataforjapan.org/)
+
+#### GitHubレポジトリ
+Code for Japanに関するGitHubレポジトリです。  
+各項目に関してのまとめ情報等を記載しています
+
+* [Code for Japanに関する情報のまとめ](https://github.com/codeforjapan/noticeboard)
+* [Code for Japan の規約類](https://github.com/codeforjapan/regulations)
+* [Code for Japan Summit](https://github.com/codeforjapan/summit)
+* [Code for Japan の今後を考える会](https://github.com/codeforjapan/governance)
+* [Code for Japan 井戸端会議 ](https://github.com/codeforjapan/IdobataKaigi)
+* [Brigade評議会](https://github.com/codeforjapan/brigade-council)
 
 -----------
 
