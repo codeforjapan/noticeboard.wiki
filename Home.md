@@ -3,12 +3,6 @@ Code for Japan掲示板
 
 ### トピックス
 
-#### Code for Japan フェロー募集
-Code for Japanでは、浪江町の復興支援を支援するフェローを募集してます。
-
-#### 募集要項 
-* [デザイナー募集](https://www.wantedly.com/projects/16415)
-
 -----------
 
 ### イベント情報
