@@ -47,6 +47,25 @@ Code for Japanに関するGitHubレポジトリです。
 * [Code for Japan 井戸端会議 ](https://github.com/codeforjapan/IdobataKaigi)
 * [Brigade評議会](https://github.com/codeforjapan/brigade-council)
 
+### 理事会
+* 理事会は隔週の月曜開催
+* 理事会の開催に合わせ、その日の決定＆報告事項を中心にした生放送を実施
+    - 21:00からの30分程度、ハングアウトオンエアで予定
+
+#### 議事録
+* [2015/07/06@フォアフロント](https://docs.google.com/document/d/1ZbfaXutbPY1uXCP-9_NWak7KUutz6T3Dk-AECjHvTHw/edit)
+
+### 公式サイト情報
+* [定款](http://code4japan.org/teikan)
+* [スポンサー＆協賛会員](http://code4japan.org/supporters)
+* [ブリゲイド今年(2014-2015)の抱負](http://code4japan.org/post/122516747528/brigade-2014-2015)
+
+### ブリゲイドの公認要件について
+ブリゲイドの公認要件は、[Brigade新規登録フォーム](https://docs.google.com/forms/d/1d0c3hFk30QS85eyvxNgd7QOnCu8TgvZJXbDYIIC1Opw/viewform)にあります
+
+* 要件が足りなくても申請をすることは可能です。
+* 活動のスタートを検討している方はこちらを参考になさって下さい。
+
 -----------
 
 公式メディア・コミュニティ
@@ -60,6 +79,7 @@ Code for Japanに関するGitHubレポジトリです。
     - [#general - Code for Japan 全般について話しをするチャンネルです](https://cfj.slack.com/messages/general/)
     - [#github - Code for Japan GitHubのアクティビティ受信するチャンネルです](https://cfj.slack.com/messages/github/)
     - [#governance - Code for Japanの今後を皆で考えるために議論をするチャンネルです](https://cfj.slack.com/messages/governance/)
+    - [#governance-council](CfJ新体制検討グループ)
     - [#idobata - Code for Japan井戸端会議について話しをするチャンンルです](https://cfj.slack.com/messages/idobata/)
     - [#public-relations - PR戦略について語るスレです。](https://cfj.slack.com/messages/public-relations/)
     - [#random - 雑談をするチャンネルです](https://cfj.slack.com/messages/random/)
