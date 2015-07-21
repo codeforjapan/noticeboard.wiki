@@ -6,6 +6,7 @@ Code for Japan掲示板
 -----------
 
 ### イベント情報
+* [Code for Japan を考える会 vol.4](https://www.facebook.com/events/1499294297062787/)
 
 #### Code for Japan 井戸端会議 イベント情報
 * [Facebookグループ](https://www.facebook.com/groups/codeforjapan/events/)
