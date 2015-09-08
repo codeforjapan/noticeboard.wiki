@@ -3,12 +3,22 @@ Code for Japan掲示板
 
 ### トピックス
 
------------
+#### イベント情報
 
-### イベント情報
-* [Code for Japan を考える会 vol.4](https://www.facebook.com/events/1499294297062787/)
-* サミット準備会企画WS（8/3・渋谷）
-* 定例飲み＆活動報告会（8/10・渋谷）
+##### Code for Japan Summit 2015は下記で開催をします
+
+* 場所：豊島区役所（旧庁舎）
+  - 池袋駅東口から5分弱。
+  - 東京都豊島区東池袋1-18-1 <https://goo.gl/5pUQ5K>
+* 日程： 2015/11/06(金) 〜 2015/11/08(日)
+  - 2015/11/06（金）：プレイベント1（平日出れる人向け）、前夜祭
+  - 2015/11/07（土）：プレイベント2（休日出れる人向け）
+  - 2015/11/08（日）：コアデイ
+##### 関連ページ
+* [Code for Japan Summit 2015 ホームページ](http://summit2015.code4japan.org/)
+* [Code for Japan Summit 2015 Facebookイベント][1]
+
+[1]: https://www.facebook.com/events/131517790520820/
 
 #### Code for Japan 井戸端会議 イベント情報
 * [Facebookグループ](https://www.facebook.com/groups/codeforjapan/events/)
@@ -46,6 +56,7 @@ Code for Japanに関するGitHubレポジトリです。
 * [Code for Japanに関する情報のまとめ](https://github.com/codeforjapan/noticeboard)
 * [Code for Japan の規約類](https://github.com/codeforjapan/regulations)
 * [Code for Japan Summit](https://github.com/codeforjapan/summit)
+* [Code for Japan 運営委員会](https://github.com/codeforjapan/steering-committe)
 * [Code for Japan の今後を考える会](https://github.com/codeforjapan/governance)
 * [Code for Japan 井戸端会議 ](https://github.com/codeforjapan/IdobataKaigi)
 * [Brigade評議会](https://github.com/codeforjapan/brigade-council)
@@ -54,9 +65,6 @@ Code for Japanに関するGitHubレポジトリです。
 * 理事会は隔週の月曜開催
 * 理事会の開催に合わせ、その日の決定＆報告事項を中心にした生放送を実施
     - 21:00からの30分程度、ハングアウトオンエアで予定
-
-#### 議事録
-* [2015/07/06@フォアフロント](https://docs.google.com/document/d/1ZbfaXutbPY1uXCP-9_NWak7KUutz6T3Dk-AECjHvTHw/edit)
 
 ### 公式サイト情報
 * [定款](http://code4japan.org/teikan)
