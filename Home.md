@@ -29,13 +29,6 @@ Code for Japan掲示板
 
 ### 関連サイト
 
-
-#### 動画
-- [Code for Japan TV 第1回](https://www.youtube.com/watch?v=_b4KSgmDV8k)
-- [Code for Japan TV vol.2](https://www.youtube.com/watch?v=W6RXeeOHuUc&feature=youtu.be)
-- [2015年下期 コーポレートフェローシップ記者会見](https://www.youtube.com/watch?v=ACU7W6FPM-U)
-- [Code for Japan コーポレートフェローシップ 2015年下期 記者会見](https://www.youtube.com/watch?v=-wE06UviqBw)
-
 #### Facebookグループ
 * **[Code for Japan 参加メンバー向けグループ](https://www.facebook.com/groups/codeforjapan/)**
 * **[CfX【Code for コミュニティ】メンバー向けグループ](https://www.facebook.com/groups/codefornamie/)**
