@@ -29,6 +29,13 @@ Code for Japan掲示板
 
 ### 関連サイト
 
+
+#### 動画
+- [Code for Japan TV 第1回](https://www.youtube.com/watch?v=_b4KSgmDV8k)
+- [Code for Japan TV vol.2](https://www.youtube.com/watch?v=W6RXeeOHuUc&feature=youtu.be)
+- [2015年下期 コーポレートフェローシップ記者会見](https://www.youtube.com/watch?v=ACU7W6FPM-U)
+- [Code for Japan コーポレートフェローシップ 2015年下期 記者会見](https://www.youtube.com/watch?v=-wE06UviqBw)
+
 #### Facebookグループ
 * **[Code for Japan 参加メンバー向けグループ](https://www.facebook.com/groups/codeforjapan/)**
 * **[CfX【Code for コミュニティ】メンバー向けグループ](https://www.facebook.com/groups/codefornamie/)**
@@ -65,11 +72,20 @@ Code for Japanに関するGitHubレポジトリです。
 * 理事会は隔週の月曜開催
 * 理事会の開催に合わせ、その日の決定＆報告事項を中心にした生放送を実施
     - 21:00からの30分程度、ハングアウトオンエアで予定
+* [Code for Japan 理事会議事録](https://drive.google.com/open?id=0B56dyvV7HuNOYk1qdEtBcWdBMHM)
+
+#### Code for Japan TV
+- [Code for Japan TV 第1回](https://www.youtube.com/watch?v=_b4KSgmDV8k)
+- [Code for Japan TV vol.2](https://www.youtube.com/watch?v=W6RXeeOHuUc&feature=youtu.be)
 
 ### 公式サイト情報
 * [定款](http://code4japan.org/teikan)
 * [スポンサー＆協賛会員](http://code4japan.org/supporters)
 * [ブリゲイド今年(2014-2015)の抱負](http://code4japan.org/post/122516747528/brigade-2014-2015)
+
+#### 動画
+- [2015年下期 コーポレートフェローシップ記者会見](https://www.youtube.com/watch?v=ACU7W6FPM-U)
+- [Code for Japan コーポレートフェローシップ 2015年下期 記者会見](https://www.youtube.com/watch?v=-wE06UviqBw)
 
 ### ブリゲイドの公認要件について
 ブリゲイドの公認要件は、[Brigade新規登録フォーム](https://docs.google.com/forms/d/1d0c3hFk30QS85eyvxNgd7QOnCu8TgvZJXbDYIIC1Opw/viewform)にあります
