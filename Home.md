@@ -70,9 +70,9 @@ Code for Japanに関するGitHubレポジトリです。
 * [Code for Japan 理事会議事録](https://drive.google.com/open?id=0B56dyvV7HuNOYk1qdEtBcWdBMHM)
 
 #### Code for Japan TV
-- [Code for Japan TV vol.1](https://www.youtube.com/watch?v=_b4KSgmDV8k)
-    - [Code for Japan TV　第一回　放送概要](https://docs.google.com/document/d/1CSMOPaexxVGMC3_4YmTPVbtV9axNLw0Uh2Mk25Kq6u4/edit
-- [Code for Japan TV vol.2](https://www.youtube.com/watch?v=W6RXeeOHuUc&feature=youtu.be)
+- [Code for Japan TV vol.1 (2015/08/18)](https://www.youtube.com/watch?v=_b4KSgmDV8k)
+    - [Code for Japan TV　第一回　放送概要 (テキスト)](https://docs.google.com/document/d/1CSMOPaexxVGMC3_4YmTPVbtV9axNLw0Uh2Mk25Kq6u4/edit)
+- [Code for Japan TV vol.2 (2015/08/31)](https://www.youtube.com/watch?v=W6RXeeOHuUc&feature=youtu.be)
 - Code for Japan TV Vol.3（延期中）
 
 ### 公式サイト情報
