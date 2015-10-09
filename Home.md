@@ -14,7 +14,9 @@ Code for Japan掲示板
   - 2015/11/06（金）：プレイベント1（平日出れる人向け）、前夜祭
   - 2015/11/07（土）：プレイベント2（休日出れる人向け）
   - 2015/11/08（日）：コアデイ
+
 ##### 関連ページ
+* [Code for Japan Summit 2015 まとめ掲示板 (Wiki)](https://github.com/codeforjapan/summit/wiki/Code-for-Japan-Summit-2015-%E3%81%BE%E3%81%A8%E3%82%81%E6%8E%B2%E7%A4%BA%E6%9D%BF-(Wiki))
 * [Code for Japan Summit 2015 ホームページ](http://summit2015.code4japan.org/)
 * [Code for Japan Summit 2015 Facebookイベント][1]
 
