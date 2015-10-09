@@ -72,6 +72,7 @@ Code for Japanに関するGitHubレポジトリです。
 #### Code for Japan TV
 - [Code for Japan TV 第1回](https://www.youtube.com/watch?v=_b4KSgmDV8k)
 - [Code for Japan TV vol.2](https://www.youtube.com/watch?v=W6RXeeOHuUc&feature=youtu.be)
+- Code for Japan TV Vol.3（延期中・online）
 
 ### 公式サイト情報
 * [定款](http://code4japan.org/teikan)
