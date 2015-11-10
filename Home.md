@@ -5,23 +5,6 @@ Code for Japan掲示板
 
 #### イベント情報
 
-##### Code for Japan Summit 2015は下記で開催をします
-
-* 場所：豊島区役所（旧庁舎）
-  - 池袋駅東口から5分弱。
-  - 東京都豊島区東池袋1-18-1 <https://goo.gl/5pUQ5K>
-* 日程： 2015/11/06(金) 〜 2015/11/08(日)
-  - 2015/11/06（金）：プレイベント1（平日出れる人向け）、前夜祭
-  - 2015/11/07（土）：プレイベント2（休日出れる人向け）
-  - 2015/11/08（日）：コアデイ
-
-##### 関連ページ
-* [Code for Japan Summit 2015 まとめ掲示板 (Wiki)](https://github.com/codeforjapan/summit/wiki/Code-for-Japan-Summit-2015-%E3%81%BE%E3%81%A8%E3%82%81%E6%8E%B2%E7%A4%BA%E6%9D%BF-(Wiki))
-* [Code for Japan Summit 2015 ホームページ](http://summit2015.code4japan.org/)
-* [Code for Japan Summit 2015 Facebookイベント][1]
-
-[1]: https://www.facebook.com/events/131517790520820/
-
 #### Code for Japan 井戸端会議 イベント情報
 * [Facebookグループ](https://www.facebook.com/groups/codeforjapan/events/)
 * [Doorkeeper](http://codeforjapan.doorkeeper.jp/)
