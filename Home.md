@@ -87,17 +87,11 @@ Code for Japanに関するGitHubレポジトリです。
 * [Slack](https://cfj.slack.com/)
     - [#general - Code for Japan 全般について話しをするチャンネルです](https://cfj.slack.com/messages/general/)
     - [#github - Code for Japan GitHubのアクティビティ受信するチャンネルです](https://cfj.slack.com/messages/github/)
-    - [#governance - Code for Japanの今後を皆で考えるために議論をするチャンネルです](https://cfj.slack.com/messages/governance/)
-    - [#governance-council](CfJ新体制検討グループ)
-    - [#idobata - Code for Japan井戸端会議について話しをするチャンンルです](https://cfj.slack.com/messages/idobata/)
     - [#public-relations - PR戦略について語るスレです。](https://cfj.slack.com/messages/public-relations/)
-    - [#random - 雑談をするチャンネルです](https://cfj.slack.com/messages/random/)
-    - [#sandbox - 投稿の練習やテストをするチャンネルです](https://cfj.slack.com/messages/sandbox/)
-    - [#summit-future - Code for Japan Summitでは、これをやりたい！などを話すチャンネル]
-(https://cfj.slack.com/messages/summit-future/)
+    - [#random - 雑談をするチャンネルです。投稿の練習やテストもここで出来ます](https://cfj.slack.com/messages/random/)
     - [#summit-2015 - Code for Japan Summit 2015についてを話すチャンネル]
 (https://cfj.slack.com/messages/summit-2015/)
-
+    - [#steering-committee　- 運営委員会に関するチャンネル](https://cfj.slack.com/messages/steering-committee/)
 * [FLickr](https://www.flickr.com/people/codeforjapan/)
     - [photos](http://www.flickr.com/photos/codeforjapan/)
 * [FLickr - CfJ Brigade](https://www.flickr.com/photos/124910724@N05/)
